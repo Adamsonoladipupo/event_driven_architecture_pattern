@@ -1,0 +1,5 @@
+Event driven architecture Pattern is a design pattern in software engineering that involves producing and reacting to events.
+Component:
+Event Source: An event source generate events when an action occures or when there is a change in state/ data
+Event: Is an action that happen, a state that chnages or a data that chnages
+Event broker: 
